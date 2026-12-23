@@ -47,16 +47,17 @@ This repository will track my progress from initial planning through implementat
 
 ## Project Roadmap
 
-| Phase | Project | Status |
+| Phase | Objective | Status |
 |---|---|---|
-| Day 00 | HomeLab Planning | In Progress |
-| Phase 1 | Raspberry Pi Setup | Not Started |
-| Phase 2 | Pi-hole Configuration | Not Started |
-| Phase 3 | Proxmox Installation | In Progress|
-| Phase 4 | Virtual Machine Deployment | Not Started |
-| Phase 5 | Active Directory Lab | Not Started |
-| Phase 6 | Network Security & Monitoring | Not Started |
-
+| Day 00 | Project planning and documentation | Completed |
+| Phase 1 | Raspberry Pi installation and configuration | Deferred |
+| Phase 2 | Pi-hole and DNS filtering | Deferred |
+| Phase 3 | Proxmox server installation | Completed |
+| Phase 4 | Windows and Linux virtual machines | In Progress |
+| Phase 5 | Active Directory lab configuration | Not Started |
+| Phase 6 | Network monitoring and security testing | Not Started |
+| Phase 7 | AI phishing detection application | In Progress |
+| Phase 8 | Discord HomeLab monitoring integration | Planned |
 ## Project Documentation
 
 I will document each stage of this project, including installation procedures, configurations, screenshots, troubleshooting, and lessons learned.
