@@ -44,6 +44,21 @@ This repository will track my progress from initial planning through implementat
 - Practice security monitoring and troubleshooting
 - Learn cybersecurity best practices
 - Build a documented technical portfolio
+## Current Project Status
+
+- [x] Proxmox installation and configuration
+- [x] Dedicated virtual machine storage
+- [x] Ubuntu Server deployment
+- [x] SSH configuration and security hardening
+- [x] Docker Engine and Docker Compose
+- [x] Git and GitHub integration
+- [x] VS Code Remote SSH
+- [x] Python development environment
+- [ ] AI phishing detection application
+- [ ] Raspberry Pi and Pi-hole
+- [ ] Active Directory lab
+- [ ] Network security monitoring
+- [ ] Discord HomeLab monitoring integration
 
 ## Project Roadmap
 
@@ -65,7 +80,8 @@ I will document each stage of this project, including installation procedures, c
 ### Daily Progress
 
 -- [Day 00 — Project Planning](Daily-Progress/Day-00-planning.md)
-
+- [Day 01 — Proxmox and Ubuntu Server Setup](Daily-Progress/Day-01-Proxmox-Ubuntu-Server-Setup.md)
+- 
 Additional documentation will be added as the HomeLab develops.
 
 ## Security Considerations
